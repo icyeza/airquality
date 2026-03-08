@@ -4,6 +4,7 @@ Serves both SQL (SQLite) and MongoDB (mongomock) databases.
 Run with: python api.py
 """
 
+import utils.session
 from flask import Flask, request, jsonify
 import sqlite3
 import mongomock
